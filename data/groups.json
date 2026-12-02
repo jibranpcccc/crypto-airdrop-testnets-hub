@@ -1,5 +1,24 @@
 [
   {
+    "title": "r/cosmosnetwork Interchain Hub",
+    "platform": "Reddit",
+    "category": "Interchain",
+    "memberCount": "110,000+ members",
+    "description": "Cosmos IBC staking airdrops (ATOM, TIA, OSMO), governance proposals, and sovereign appchains.",
+    "joinUrl": "https://www.reddit.com/r/cosmosnetwork/",
+    "tags": [
+      "cosmos",
+      "atom",
+      "celestia",
+      "airdrops"
+    ],
+    "id": "crypto-airdrop-testnets-hub-reddit-12",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-02"
+  },
+  {
     "title": "r/solana High Throughput Alpha",
     "platform": "Reddit",
     "category": "Solana Drops",
@@ -15,7 +34,7 @@
     "id": "crypto-airdrop-testnets-hub-reddit-11",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-11-30"
   },
   {
@@ -910,24 +929,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "r/cosmosnetwork Interchain Hub",
-    "platform": "Reddit",
-    "category": "Interchain",
-    "memberCount": "110,000+ members",
-    "description": "Cosmos IBC staking airdrops (ATOM, TIA, OSMO), governance proposals, and sovereign appchains.",
-    "joinUrl": "https://www.reddit.com/r/cosmosnetwork/",
-    "tags": [
-      "cosmos",
-      "atom",
-      "celestia",
-      "airdrops"
-    ],
-    "id": "crypto-airdrop-testnets-hub-reddit-12",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "r/defi Decentralized Protocols",
