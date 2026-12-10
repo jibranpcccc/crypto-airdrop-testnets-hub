@@ -1,5 +1,24 @@
 [
   {
+    "title": "Berachain Official Discord",
+    "platform": "Discord",
+    "category": "Proof-of-Liquidity",
+    "memberCount": "160,000+ members",
+    "description": "Official Discord server for the Bera community, testnet faucets, validator instructions, and ecosystem dApps.",
+    "joinUrl": "https://discord.gg/berachain",
+    "tags": [
+      "berachain",
+      "discord",
+      "faucets",
+      "testnet"
+    ],
+    "id": "crypto-airdrop-testnets-hub-discord-17",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "title": "zkSync Official Discord Server",
     "platform": "Discord",
     "category": "ZK Rollups",
@@ -15,7 +34,7 @@
     "id": "crypto-airdrop-testnets-hub-discord-16",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -1005,24 +1024,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "Berachain Official Discord",
-    "platform": "Discord",
-    "category": "Proof-of-Liquidity",
-    "memberCount": "160,000+ members",
-    "description": "Official Discord server for the Bera community, testnet faucets, validator instructions, and ecosystem dApps.",
-    "joinUrl": "https://discord.gg/berachain",
-    "tags": [
-      "berachain",
-      "discord",
-      "faucets",
-      "testnet"
-    ],
-    "id": "crypto-airdrop-testnets-hub-discord-17",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "Starknet Community Discord",
