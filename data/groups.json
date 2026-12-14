@@ -1,5 +1,24 @@
 [
   {
+    "title": "Starknet Community Discord",
+    "platform": "Discord",
+    "category": "ZK Systems",
+    "memberCount": "140,000+ members",
+    "description": "Official server for Starknet developers, testnet alpha, grant proposals, and ecosystem updates.",
+    "joinUrl": "https://discord.gg/starknet",
+    "tags": [
+      "starknet",
+      "discord",
+      "cairo",
+      "layer2"
+    ],
+    "id": "crypto-airdrop-testnets-hub-discord-18",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-14"
+  },
+  {
     "title": "Berachain Official Discord",
     "platform": "Discord",
     "category": "Proof-of-Liquidity",
@@ -15,7 +34,7 @@
     "id": "crypto-airdrop-testnets-hub-discord-17",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-10"
   },
   {
@@ -1024,24 +1043,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "Starknet Community Discord",
-    "platform": "Discord",
-    "category": "ZK Systems",
-    "memberCount": "140,000+ members",
-    "description": "Official server for Starknet developers, testnet alpha, grant proposals, and ecosystem updates.",
-    "joinUrl": "https://discord.gg/starknet",
-    "tags": [
-      "starknet",
-      "discord",
-      "cairo",
-      "layer2"
-    ],
-    "id": "crypto-airdrop-testnets-hub-discord-18",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "Base Ecosystem Discord Server",
