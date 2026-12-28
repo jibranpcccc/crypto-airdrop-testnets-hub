@@ -1,5 +1,24 @@
 [
   {
+    "title": "Testnet Tasks & Faucets Telegram",
+    "platform": "Telegram",
+    "category": "Faucet Alerts",
+    "memberCount": "78,000+ members",
+    "description": "Real-time updates on active testnet faucets, network configurations, RPC endpoints, and task claim guides.",
+    "joinUrl": "https://t.me/testnet_news",
+    "tags": [
+      "testnet",
+      "telegram",
+      "faucets",
+      "rpc"
+    ],
+    "id": "crypto-airdrop-testnets-hub-telegram-23",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-28"
+  },
+  {
     "title": "Crypto Airdrops Alpha Telegram",
     "platform": "Telegram",
     "category": "Testnet Tasks",
@@ -15,7 +34,7 @@
     "id": "crypto-airdrop-testnets-hub-telegram-22",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-26"
   },
   {
@@ -1119,24 +1138,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "Testnet Tasks & Faucets Telegram",
-    "platform": "Telegram",
-    "category": "Faucet Alerts",
-    "memberCount": "78,000+ members",
-    "description": "Real-time updates on active testnet faucets, network configurations, RPC endpoints, and task claim guides.",
-    "joinUrl": "https://t.me/testnet_news",
-    "tags": [
-      "testnet",
-      "telegram",
-      "faucets",
-      "rpc"
-    ],
-    "id": "crypto-airdrop-testnets-hub-telegram-23",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "DeFi Airdrops Radar Telegram",
