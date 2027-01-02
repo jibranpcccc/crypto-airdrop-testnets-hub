@@ -1,5 +1,24 @@
 [
   {
+    "title": "CoinMarketCap Fast Alerts Telegram",
+    "platform": "Telegram",
+    "category": "Market Data",
+    "memberCount": "210,000+ members",
+    "description": "Official CoinMarketCap updates, trending token rankings, and exchange listings.",
+    "joinUrl": "https://t.me/CoinMarketCap",
+    "tags": [
+      "coinmarketcap",
+      "telegram",
+      "rankings",
+      "crypto"
+    ],
+    "id": "crypto-airdrop-testnets-hub-telegram-26",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "title": "Crypto News & Alpha Radar Telegram",
     "platform": "Telegram",
     "category": "Breaking News",
@@ -15,7 +34,7 @@
     "id": "crypto-airdrop-testnets-hub-telegram-25",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -1176,24 +1195,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "CoinMarketCap Fast Alerts Telegram",
-    "platform": "Telegram",
-    "category": "Market Data",
-    "memberCount": "210,000+ members",
-    "description": "Official CoinMarketCap updates, trending token rankings, and exchange listings.",
-    "joinUrl": "https://t.me/CoinMarketCap",
-    "tags": [
-      "coinmarketcap",
-      "telegram",
-      "rankings",
-      "crypto"
-    ],
-    "id": "crypto-airdrop-testnets-hub-telegram-26",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "r/CryptoMarkets Data & Technicals",
